@@ -22,6 +22,7 @@
             <nav aria-label="Page sections">
             <a href="#about">About</a>
             <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
             <a href="#experience">Experience</a>
             <a href="#leadership">Leadership</a>
             <a href="#skills">Skills</a>
@@ -75,6 +76,53 @@
                 </ul>
             </section>
         </div>
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">CS 110 projects</h2>
+            <div class="course-projects">
+                <article class="turtle-project">
+                    <p class="organization">Project 3 · Python Turtle</p>
+                    <h3>A neighborhood in Turtle</h3>
+                    <p>I used functions for houses, trees, clouds, and flowers, then varied their sizes, colors, and positions to draw two rows of houses.</p>
+                    <a class="project-image" href="projects/turtle-neighborhood.png" aria-label="Open the full-size Turtle neighborhood drawing">
+                        <img src="projects/turtle-neighborhood.png" width="1706" height="1670" loading="lazy" alt="Two rows of houses with colorful triangular roofs sit beneath three clouds and a yellow sun.">
+                    </a>
+                    <a class="report-link" href="projects/turtle-neighborhood.py" download>Download Turtle program (.py)</a>
+                </article>
+                <div class="notebook-projects">
+                    <article>
+                        <p class="organization">Project 4 · Python and spaCy</p>
+                        <h3>Word frequency in <cite>Pride and Prejudice</cite></h3>
+                        <p>“The” topped my first count at 4,800 occurrences. After I removed common words and grouped word forms with spaCy, Elizabeth and Darcy rose to the top.</p>
+                        <details>
+                            <summary>Compare the word counts</summary>
+                            <table>
+                                <caption>Three most frequent words in each count</caption>
+                                <thead><tr><th scope="col">Original word</th><th scope="col">Count</th><th scope="col">Cleaned word</th><th scope="col">Count</th></tr></thead>
+                                <tbody>
+                                    <tr><td>the</td><td>4,800</td><td>elizabeth</td><td>639</td></tr>
+                                    <tr><td>to</td><td>4,325</td><td>darcy</td><td>428</td></tr>
+                                    <tr><td>of</td><td>3,917</td><td>say</td><td>426</td></tr>
+                                </tbody>
+                            </table>
+                        </details>
+                        <a class="report-link" href="projects/word-frequency.ipynb" download>Download text analysis notebook (.ipynb)</a>
+                    </article>
+                    <article>
+                        <p class="organization">Project 6 · pandas and seaborn</p>
+                        <h3>Weekly trading volume in 2023</h3>
+                        <p>My dataset averaged 50.89 million shares traded per week in 2023. I plotted volume over time to see when trading spiked and used a box plot to compare those weeks with a typical week.</p>
+                        <details>
+                            <summary>View the trading volume charts</summary>
+                            <a class="project-image" href="projects/weekly-volume.png" aria-label="Open the full-size weekly trading volume charts">
+                                <img src="projects/weekly-volume.png" loading="lazy" alt="Line chart of weekly volume with the average marked at 50.89 million shares, alongside a box plot of the same weeks.">
+                            </a>
+                        </details>
+                        <a class="report-link" href="projects/trading-volume.ipynb" download>Download volume analysis notebook (.ipynb)</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <section id="experience">
             <h2>Experience</h2>
             <article class="entry">
