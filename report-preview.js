@@ -9,7 +9,7 @@
 
     function show(number) {
         page = Math.max(1, Math.min(count, number));
-        image.src = 'report-pages/page-' + String(page).padStart(2, '0') + '.jpg';
+        image.src = 'page-' + String(page).padStart(2, '0') + '.jpg';
         image.alt = 'Industrials sector report, page ' + page;
         status.textContent = 'Page ' + page + ' of ' + count;
         previous.disabled = page === 1;
